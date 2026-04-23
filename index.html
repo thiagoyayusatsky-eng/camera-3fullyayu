@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Câmera Wi-Fi Externa com IA, 3 lentes, zoom óptico, IP66. Oferta exclusiva na Shopee. Clique e garanta segurança inteligente!">
+    <title>🔥 OFERTA | Câmera IA IP66 com 3 Lentes - SecureCam 360</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif;
+            background: #050b12;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* Fundo tecnológico */
+        .tech-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            background: radial-gradient(circle at 20% 30%, #0a1428, #020408 90%);
+            overflow: hidden;
+        }
+
+        .tech-bg::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                repeating-linear-gradient(transparent 0px, transparent 2px, rgba(0, 200, 255, 0.03) 2px, rgba(0, 100, 255, 0.02) 4px),
+                repeating-linear-gradient(90deg, transparent 0px, transparent 2px, rgba(0, 200, 255, 0.03) 2px, rgba(0, 100, 255, 0.02) 4px);
+            background-size: 50px 50px;
+            pointer-events: none;
+        }
+
+        .glow-sensor {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(0, 180, 255, 0.1), transparent 70%);
+            border-radius: 50%;
+            filter: blur(80px);
+            bottom: -200px;
+            right: -150px;
+            animation: floatRadar 14s infinite alternate;
+        }
+
+        @keyframes floatRadar {
+            0% { transform: translate(0,0) scale(1); opacity: 0.3; }
+            100% { transform: translate(-60px, -100px) scale(1.3); opacity: 0.7; }
+        }
+
+        .page {
+            position: relative;
+            z-index: 10;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 24px 24px 60px;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(0, 200, 255, 0.3);
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #00e5ff, #0055ff);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(0, 180, 255, 0.5);
+        }
+
+        .logo-icon svg {
+            width: 28px;
+            height: 28px;
+            stroke: #fff;
+            stroke-width: 1.8;
+            fill: none;
+        }
+
+        .logo-text {
+            font-size: 1.6rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ffffff, #00e5ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .offer-badge {
+            background: linear-gradient(90deg, #ff6b6b, #ee5a5a);
+            padding: 8px 24px;
+            border-radius: 40px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            animation: pulseBadge 1.5s infinite;
+            box-shadow: 0 0 15px rgba(255,107,107,0.5);
+        }
+
+        @keyframes pulseBadge {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 15px rgba(255,107,107,0.5); }
+            50% { transform: scale(1.05); box-shadow: 0 0 30px rgba(255,107,107,0.8); }
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #ffffff, #00e5ff, #7c3aed);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-sub {
+            font-size: 1.1rem;
+            color: rgba(255,255,255,0.7);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .ai-chip {
+            display: inline-block;
+            background: linear-gradient(90deg, #7c3aed, #00e5ff);
+            padding: 6px 24px;
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+
+        /* Galeria */
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin: 50px 0;
+        }
+
+        .product-card {
+            background: rgba(10, 25, 35, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 229, 255, 0.3);
+            border-radius: 28px;
+            padding: 24px;
+            width: 100%;
+            max-width: 400px;
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            border-color: #00e5ff;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.5);
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 18px;
+            border: 1px solid rgba(0,229,255,0.2);
+        }
+
+        .product-label {
+            margin-top: 16px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            color: #00e5ff;
+            text-align: center;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+            margin: 60px 0;
+        }
+
+        .feature {
+            background: rgba(0, 0, 0, 0.45);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(0, 229, 255, 0.2);
+            border-radius: 24px;
+            padding: 28px 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            border-color: #00e5ff;
+            background: rgba(0, 160, 255, 0.08);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 14px;
+        }
+
+        .feature h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            color: #00e5ff;
+        }
+
+        /* BOTÃO CTA PRINCIPAL - DESTAQUE MÁXIMO */
+        .cta-wrapper {
+            text-align: center;
+            margin: 50px 0;
+            position: relative;
+        }
+
+        .btn-cta-super {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a5a, #ff9040);
+            color: #fff;
+            font-size: 1.8rem;
+            font-weight: 900;
+            padding: 25px 70px;
+            border-radius: 80px;
+            text-decoration: none;
+            box-shadow: 0 0 30px rgba(255,107,107,0.8), 0 15px 40px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            animation: btnPulse 1.2s infinite;
+        }
+
+        @keyframes btnPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 30px rgba(255,107,107,0.8); }
+            50% { transform: scale(1.02); box-shadow: 0 0 50px rgba(255,107,107,1); }
+        }
+
+        .btn-cta-super:hover {
+            transform: scale(1.05);
+            background: linear-gradient(135deg, #ff8888, #ff6b6b, #ffaa66);
+            box-shadow: 0 0 50px rgba(255,107,107,1);
+        }
+
+        .btn-cta-super span:first-child {
+            font-size: 2rem;
+        }
+
+        /* Banner de urgência */
+        .urgency-banner {
+            background: linear-gradient(90deg, rgba(255,107,107,0.2), rgba(255,107,107,0.05));
+            border-left: 5px solid #ff6b6b;
+            padding: 20px 28px;
+            border-radius: 20px;
+            margin: 30px auto;
+            max-width: 600px;
+            text-align: center;
+        }
+
+        .urgency-banner p {
+            font-size: 1rem;
+            color: #ffaa88;
+        }
+
+        .stock-count {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #ff6b6b;
+        }
+
+        /* Banner IP66 */
+        .ip-banner {
+            background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(0, 100, 200, 0.2));
+            border: 2px solid rgba(0, 229, 255, 0.4);
+            border-radius: 44px;
+            padding: 42px 28px;
+            text-align: center;
+            margin: 50px 0;
+        }
+
+        .ip-rating-big {
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: #ffd966;
+            letter-spacing: 2px;
+        }
+
+        .trust-seal {
+            background: linear-gradient(90deg, #ffd700, #ffaa33);
+            display: inline-block;
+            padding: 6px 28px;
+            border-radius: 40px;
+            color: #0a0f1a;
+            font-weight: 800;
+        }
+
+        /* Depoimentos */
+        .testimonials {
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 32px;
+            padding: 40px 24px;
+            margin: 50px 0;
+            text-align: center;
+        }
+
+        .stars {
+            color: #ffc107;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        /* Botão flutuante mobile */
+        .floating-cta {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #ff6b6b, #ee5a5a);
+            padding: 16px 20px;
+            border-radius: 60px;
+            text-align: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+            z-index: 1000;
+            box-shadow: 0 5px 25px rgba(255,107,107,0.6);
+            display: none;
+            animation: btnPulse 1.2s infinite;
+        }
+
+        .floating-cta a {
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        @media (max-width: 680px) {
+            .btn-cta-super { font-size: 1.1rem; padding: 16px 30px; gap: 10px; }
+            .btn-cta-super span:first-child { font-size: 1.3rem; }
+            .hero h1 { font-size: 1.6rem; }
+            .floating-cta { display: block; }
+            .page { padding-bottom: 100px; }
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(0, 229, 255, 0.15);
+            margin-top: 30px;
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.4);
+        }
+    </style>
+</head>
+<body>
+
+<div class="tech-bg">
+    <div class="glow-sensor"></div>
+</div>
+
+<div class="page">
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M5 12a7 7 0 0 1 14 0" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M2 12a10 10 0 0 1 20 0" stroke="currentColor" stroke-width="1.5"/>
+                </svg>
+            </div>
+            <span class="logo-text">SecureCam 360</span>
+        </div>
+        <div class="offer-badge">
+            🔥 OFERTA RELÂMPAGO 🔥
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <div class="ai-chip">🧠 Inteligência Artificial de Ponta</div>
+        <h1>Câmera Wi-Fi Externa 3 Lentes<br>Zoom Óptico + Reconhecimento por IA</h1>
+        <p class="hero-sub">Detecta humanos e animais · Visão noturna colorida · IP66 à prova d'água</p>
+    </div>
+
+    <!-- Galeria -->
+    <div class="gallery">
+        <div class="product-card">
+            <img src="https://i.im.ge/eGPpKY/2026-04-23_14-00.png" alt="Câmera 3 lentes IP66">
+            <div class="product-label">📹 3 Lentes + Cobertura Total 360°</div>
+        </div>
+        <div class="product-card">
+            <img src="https://i.im.ge/eGPJlD/2026-04-23_14-01_1.png" alt="Gravação na nuvem">
+            <div class="product-label">☁️ Gravação na Nuvem + Cartão de Memória</div>
+        </div>
+    </div>
+
+    <!-- Features -->
+    <div class="features">
+        <div class="feature"><div class="feature-icon">🧠</div><h3>Reconhecimento por IA</h3></div>
+        <div class="feature"><div class="feature-icon">🔍</div><h3>Zoom Óptico Real</h3></div>
+        <div class="feature"><div class="feature-icon">🌙</div><h3>Visão Noturna Colorida</h3></div>
+        <div class="feature"><div class="feature-icon">💧</div><h3>IP66 Resistente</h3></div>
+        <div class="feature"><div class="feature-icon">☁️</div><h3>Armazenamento Duplo</h3></div>
+        <div class="feature"><div class="feature-icon">🔊</div><h3>Áudio Bidirecional</h3></div>
+    </div>
+
+    <!-- Banner IP66 -->
+    <div class="ip-banner">
+        <div class="ip-rating-big">🏆 IP66 · IP66 · IP66</div>
+        <p>Certificação internacional à prova d'água e poeira</p>
+        <div class="trust-seal">⭐ Garantia de 12 meses ⭐</div>
+    </div>
+
+    <!-- Depoimentos -->
+    <div class="testimonials">
+        <div class="stars">★★★★★</div>
+        <div class="testimonial-text">"A IA reconhece meu cachorro e não dispara alarme falso. Imagem noturna surreal!"</div>
+        <p style="margin-top: 12px;">— Marcelo R.</p>
+        <div class="stars" style="margin-top: 28px;">★★★★★</div>
+        <div class="testimonial-text">"Zoom óptico pega placas de carro a 25 metros com nitidez. Recomendo 100%."</div>
+        <p style="margin-top: 12px;">— Patrícia S.</p>
+    </div>
+
+    <!-- BANNER DE URGÊNCIA -->
+    <div class="urgency-banner">
+        <p>⚠️ <strong class="stock-count">ESTOQUE LIMITADO</strong> ⚠️</p>
+        <p>🔔 Mais de 300 pessoas estão vendo este produto agora</p>
+        <p>🏃‍♂️ Oferta válida apenas hoje!</p>
+    </div>
+
+    <!-- BOTÃO PRINCIPAL - DESTAQUE MÁXIMO -->
+    <div class="cta-wrapper">
+        <a href="https://s.shopee.com.br/6fda9GhyMi" target="_blank" class="btn-cta-super">
+            <span>🛡️</span> GARANTIR MINHA CÂMERA IA <span>🔥</span>
+        </a>
+        <p style="margin-top: 15px; font-size: 0.8rem; color: rgba(255,255,255,0.5);">🔒 Compra 100% segura na Shopee · Parcelamento disponível</p>
+    </div>
+
+    <!-- Botão flutuante para mobile -->
+    <div class="floating-cta">
+        <a href="https://s.shopee.com.br/6fda9GhyMi" target="_blank">
+            <span>🛒</span> COMPRAR AGORA - OFERTA LIMITADA <span>⚡</span>
+        </a>
+    </div>
+
+    <footer>
+        <p>© 2026 · SecureCam 360 — Monitoramento inteligente com tecnologia de ponta.</p>
+    </footer>
+</div>
+
+<script>
+    document.querySelectorAll('a[href*="shopee.com.br"]').forEach(link => {
+        link.setAttribute('target', '_blank');
+        link.setAttribute('rel', 'noopener noreferrer');
+    });
+</script>
+</body>
+</html>
